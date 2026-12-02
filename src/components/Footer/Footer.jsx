@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="footer-container">
       <div className="app-store-play">
-        <h1>Md. Arshad</h1>
+        <h1>Rohan Shorey</h1>
         <p>
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque, quia
           eius est sunt consectetur rem possimus officia minima reiciendis
